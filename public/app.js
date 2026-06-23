@@ -17,8 +17,8 @@ const emptyStateHtml = `
   <div class="empty-state">
     <h2>무엇을 물어볼까요?</h2>
     <div class="suggestions">
-      <button type="button" data-prompt="내 프로필을 바탕으로 자기소개를 만들어줘.">자기소개</button>
-      <button type="button" data-prompt="내 관심사를 바탕으로 프로젝트 아이디어 3개 추천해줘.">프로젝트 추천</button>
+      <button type="button" data-prompt="사용자의 프로필을 바탕으로 자기소개를 만들어줘.">자기소개</button>
+      <button type="button" data-prompt="사용자의 관심사를 바탕으로 프로젝트 아이디어 3개 추천해줘.">프로젝트 추천</button>
       <button type="button" data-prompt="멋쟁이사자처럼 세미나에서 보여줄 데모 질문을 만들어줘.">데모 질문</button>
     </div>
   </div>
